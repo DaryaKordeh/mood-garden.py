@@ -24,10 +24,6 @@ The only external library is **pandas**, which handles all the data.
 ## What I practiced
 Reading and writing CSV files, filtering rows, `concat`, `value_counts`, and keeping functions small enough that I can still understand them next week.
 
-## Ideas for later
-- A monthly view
-- Editing older days
-- Streaks, because who doesn't like a streak
 
 ## A small note
 Your entries stay on your computer. If you push this project to GitHub, don't upload your `garden.csv`. It's your diary, after all.
